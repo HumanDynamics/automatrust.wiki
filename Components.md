@@ -10,17 +10,13 @@ The following is a initial brainstormed listing:
 * Identity services
    * Certification
 * "Electronic Financial Services"
-* Trustee or Custodial Services
+* Trustee or Custodial Services (for loans)
 * Safe deposit box leasing
 * Long Term Records Management (Internal)
 * Notices and Disclosures
-* Record 
-* Leasing of Personal Property
-* Escrow
 
-# CUSOs:
 
-# Preapproved Activities and Services
+# CUSOs: Preapproved Activities and Services
 * Title 12: Banks and Banking
 * PART 712—CREDIT UNION SERVICE ORGANIZATIONS (CUSOs)
 * http://www.ecfr.gov/cgi-bin/text-idx?SID=db2ab3aefbd32b861b2dec2166ab89c6&mc=true&node=se12.7.712_15&rgn=div8
