@@ -14,7 +14,7 @@ The following is a initial brainstormed listing:
 * Safe deposit box leasing
 * Long Term Records Management (Internal)
 * Notices and Disclosures
-
+* Insurance
 
 # CUSOs: Preapproved Activities and Services
 * Title 12: Banks and Banking
