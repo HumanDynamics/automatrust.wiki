@@ -3,7 +3,7 @@
 The following is a initial brainstormed listing:
 * Accounts: 
    * Individual depository accounts (checking, savings, other?)
-   * Business accounts?
+   * Business accounts
 * Loans and Lines of Credit
    * Individual loans, Small business, Auto, Home
 * Financial Counseling
