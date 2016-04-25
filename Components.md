@@ -1,8 +1,8 @@
 # Software Components of All Virtual Credit Unions
 
 The following is a initial brainstormed listing:
-* Accounts: 
-   * Individual depository accounts (checking, savings, other?)
+* Accounts (checking, savings)
+   * Individual depository accounts
    * Business accounts
 * Loans and Lines of Credit
    * Individual loans, Small business, Auto, Home
