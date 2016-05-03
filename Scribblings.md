@@ -13,5 +13,5 @@
 - Introducing faster business practices / floss software to credit unions
 
 - Out of scope:
-  - Encoding legal rules as code
+  - Encoding legal rules as code / DSLs for things
   - All-online credit union
