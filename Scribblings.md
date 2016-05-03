@@ -1,0 +1,17 @@
+- Sales pitch: Leveraging legal capabilities of credit union (fiduciary)
+- Data / Identity
+  - Providing
+    - Dropbox-y
+    - Oauth
+  - Selling
+- Use cases
+  - Labelling: technical vs legal vs business
+- Testing
+- Technological challenges
+- Legal challenges
+- Regs
+- Introducing faster business practices / floss software to credit unions
+
+- Out of scope:
+  - Encoding legal rules as code
+  - All-online credit union
